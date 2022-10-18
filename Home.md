@@ -9,6 +9,6 @@ For information about contributing, see the [Contributing page](https://github.c
 ## Codes
 
 1. `gshs`
-2. `gshs'
+2. `gshs`
 
 It's just a jekyll site, afterall! :wink:
