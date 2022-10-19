@@ -6,14 +6,14 @@ This directory contains the code for the mat2py docs site, [mat2py](https://gith
 
 For information about contributing, see the [Contributing page](https://github.com/mn5hk/mat2py).
 
-##Introduction
+## Introduction
 
 <ul>
 <li>General introduction to GRACE</li>
 <li>Speric harmonics analysis</li>
 </ul>
 
-##The Inspiration
+## The Inspiration
 
 Why do we need this software? Open source GRACE spherical harmonic analysis.
 
