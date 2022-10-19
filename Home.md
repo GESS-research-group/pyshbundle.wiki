@@ -24,6 +24,7 @@ Why do we need this software? Open source GRACE spherical harmonic analysis.
 <li>How to preprocess data?</li>
 <li>What all functionalities?</li>
 <li>Some example codes</li>
+</ul>
 
 ## Codes
 
