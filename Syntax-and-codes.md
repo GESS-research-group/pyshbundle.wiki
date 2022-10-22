@@ -13,7 +13,7 @@
 `h`     &ensp;&ensp;&ensp;&ensp;&ensp;(default: 0), height above Earth mean radius [m] <br>
 `jflag` &ensp;(default: true), determines whether to subtract GRS80. <be>
 #### Outputs<be>
-`gshs` &ensp;Global spheric harmonic synthesis<br>
+`gshs` &ensp;&ensp;&ensp;Global spheric harmonic synthesis<br>
 #### Modules used<br>
 >cs2sc, normalklm, plm, eigengrav, ispec
 2. `gshs`
