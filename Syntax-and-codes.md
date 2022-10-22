@@ -3,7 +3,7 @@
 
 ### GRACE_Data_Driven_Correction_Vishwakarma 
 #### Description: <br>
-the function uses data-driven approach published and explained in Vishwakarma et al. 2017, AGU WRR paper. doi:10.1002/2017WR021150. <br>
+the function uses data-driven approach published and explained in Vishwakarma et al. 2017, AGU WRR paper. [doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
 
 #### Inputs<br>
 `F` &ensp;&ensp;&ensp;&ensp;a cell matrix with one column containing SH coefficients <br>
