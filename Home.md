@@ -27,10 +27,3 @@ Why do we need this software? Open source GRACE spherical harmonic analysis.
 <li>What all functionalities?</li>
 <li>Some example codes</li>
 </ul>
-
-## Codes
-
-1. `gshs`
-2. `gshs`
-
-It's just a jekyll site, afterall! :wink:
