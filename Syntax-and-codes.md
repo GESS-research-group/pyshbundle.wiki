@@ -1,7 +1,8 @@
 ## Codes
 
 ### gshs   
-#### Description: Global Spherical Harmonic Synthesis <br>
+#### Description: 
+>Global Spherical Harmonic Synthesis <br>
 #### Inputs<br>
 `field` set of SH coefficients, either in SC-triangle or CS-square format <br>
 `quant` [‘none’, ‘water’] <br>
