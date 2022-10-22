@@ -30,7 +30,7 @@ calculates the spherical harmonic coefficients for a gridded global field by:
 	<li>first Neumann method </li>
 	<li>second Neumann method </li>
 	<li>block mean values</li>
-</ul>
+</ul><br>
 #### Inputs<br>
 `field` &ensp;set of SH coefficients, either in SC-triangle or CS-square format <br>
 `quant` &ensp;[‘none’, ‘water’] <br>
