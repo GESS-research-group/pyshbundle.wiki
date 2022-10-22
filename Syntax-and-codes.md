@@ -4,7 +4,7 @@
 #### Description: 
 >Global Spherical Harmonic Synthesis <br>
 #### Inputs<br>
-`field` set of SH coefficients, either in SC-triangle or CS-square format <br>
+`field` &ensp;set of SH coefficients, either in SC-triangle or CS-square format <br>
 `quant` [‘none’, ‘water’] <br>
 `grd`   [‘pole’, ‘mesh’, ‘block’, ‘cell’] <br>
 `n`     grid size parameter n. (default: n = lmax, determined from field) <br>
