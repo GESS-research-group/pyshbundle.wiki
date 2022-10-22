@@ -22,15 +22,14 @@ Global Spherical Harmonic Synthesis <br>
 
 ### gsha
 #### Description: <br>
-calculates the spherical harmonic coefficients for a gridded global field by: 
-<ul>
-	<li>least squares </li>
-	<li>weighted least squares </li>
-	<li>approximate quadrature </li>
-	<li>first Neumann method </li>
-	<li>second Neumann method </li>
-	<li>block mean values</li>
-</ul><br>
+calculates the spherical harmonic coefficients for a gridded global field by: <br>
+	&ensp;&ensp;&ensp;least squares <br>
+	&ensp;&ensp;&ensp;weighted least squares <br>
+	&ensp;&ensp;&ensp;approximate quadrature <br>
+	&ensp;&ensp;&ensp;first Neumann method <br>
+	&ensp;&ensp;&ensp;second Neumann method <br>
+	&ensp;&ensp;&ensp;block mean values <br>
+
 #### Inputs<br>
 `field` &ensp;set of SH coefficients, either in SC-triangle or CS-square format <br>
 `quant` &ensp;[‘none’, ‘water’] <br>
