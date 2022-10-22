@@ -21,8 +21,8 @@ Global Spherical Harmonic Synthesis <br>
 
 
 ### gsha
-####Description: <br>
-calculates the spherical harmonic coefficients for a gridded global field by 
+#### Description: <br>
+calculates the spherical harmonic coefficients for a gridded global field by: 
 <ul>
 	<li>least squares </li>
 	<li>weighted least squares </li>
