@@ -13,6 +13,6 @@ latitude samples n ('blocks') or n+1. <br>
 `jflag` (default: true), determines whether to subtract GRS80. <be>
 ####Outputs<be>
 `gshs` Global spheric harmonic synthesis<br>
-####Modules used<br>
+#### Modules used<br>
 >cs2sc, normalklm, plm, eigengrav, ispec
 2. `gshs`
