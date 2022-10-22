@@ -49,7 +49,7 @@ calculates the spherical harmonic coefficients for a gridded global field by: <b
 `h`     &ensp;&ensp;&ensp;&ensp;&ensp;(default: 0), height above Earth mean radius [m] <br>
 `jflag` &ensp;(default: true), determines whether to subtract GRS80. <be>
 #### Outputs<be>
-`gshs` &ensp;&ensp;Global spheric harmonic synthesis<br>
+`cs` &ensp;&ensp;Clm, Slm in |C\S| format <br>
 #### Modules used<br>
->cs2sc, normalklm, plm, eigengrav, ispec
+>plm, iplm, neumann, sc2cs 
 <br>
