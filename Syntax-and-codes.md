@@ -3,7 +3,7 @@
 
 ### GRACE_Data_Driven_Correction_Vishwakarma 
 #### Description: <br>
-the function uses data-driven approach published and explained in Vishwakarma et al. 2017, AGU WRR paper. [doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
+the function uses data-driven approach published and explained in [Vishwakarma et al. 2017, AGU WRR paper. doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
 
 #### Inputs<br>
 `F` &ensp;&ensp;&ensp;&ensp;a cell matrix with one column containing SH coefficients <br>
@@ -80,3 +80,20 @@ calculates the spherical harmonic coefficients for a gridded global field by: <b
 
 
 
+### Phase_calc 
+#### Description: <br>
+Computes the phase difference between two timeseries based on the Hilbert transform method by [Philip et al. (2012) doi:10.1029/2012GL052495](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2012GL052495). The function is called by the Grace_Data_Driven_Correction function based on the paper [Vishwakarma et al. 2017, AGU WRR paper. doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
+
+#### Inputs<br>
+`F` &ensp;&ensp;&ensp;&ensp;a cell matrix with one column containing SH coefficients <br>
+`cf` &ensp;&ensp;&ensp;&ensp;the column in F that contains SH coefficients from GRACE <br>
+`GaussianR` &ensp;radius of the Gaussian filter (recommened = 400)  <br>
+`basins`   &ensp;mask functions of basin, a cell data format with one column and each entry is a 360 x 720 matrix with 1 inside the catchment and 0 outside <br>
+#### Outputs<br>
+every output has a size (number of months x basins) <br>
+`RecoveredTWS` &ensp;&ensp;&ensp;corrected data-driven time-series (Least Squares fit method) <br>
+`RecoveredTWS2` &ensp;&ensp;&ensp;corrected data-driven time-series (shift and amplify method) <br>
+`FilteredTS` &ensp;&ensp;&ensp;gaussian filtered GRACE TWS time-series for all the basins. <br>
+#### Modules used<br>
+>gaussian, cs2sc, gshs, gsha, naninterp, Phase_calc 
+<br>
