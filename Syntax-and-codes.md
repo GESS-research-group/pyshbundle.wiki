@@ -78,6 +78,29 @@ calculates the spherical harmonic coefficients for a gridded global field by: <b
 
 
 
+### neumann
+#### Description: <br>
+returns the weights and nodes for Neumann's numerical integration <br>
+NB1 In 1st N-method, length(x) should not become too high, since a linear system of this size is solved. Eg: 500.<br>
+NB2 No use is made of potential symmetries of nodes.<br><br>
+
+
+
+#### Inputs<br>
+`inn` &ensp;&ensp;&ensp;&ensp;input; can either be `n` -> number of weights and number of base points; or `x` ->  base points (nodes) in the interval [-1;1]<br>
+If the input is `n`, we apply 1st Neumann method <br>
+If the input is `x`, we apply 2nd Neumann method <br>
+
+#### Outputs<br>
+`w` &ensp;&ensp;&ensp;quadrature weights <br>
+`x` &ensp;&ensp;&ensp;base points (nodes) in the interval [-1;1]<br>
+#### Modules used<br>
+>plm, grule
+<br>
+
+
+
+
 
 ### normalklm
 #### Description: <br>
