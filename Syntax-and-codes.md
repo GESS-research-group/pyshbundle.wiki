@@ -92,6 +92,18 @@ The function converts the rectangular (L+1)x(2L+1) matrix field, containing sphe
 
 
 
+### cs2sc 
+#### Description: <br>
+The function converts the storage format into a square (L+1)x(L+1) matrix in |C\S| format to rectangular (L+1)x(2L+1) matrix field, containing spherical harmonics coefficients in /S|C\ .<br>
+
+#### Inputs<br>
+`field` &ensp;&ensp;&ensp;&ensp;the square (L+1)x(L+1) matrix FIELD , containing spherical harmonics coefficients in |C\S| storage format <br>
+
+#### Outputs<br>
+`cs` &ensp;&ensp;&ensp;&ensp;rectangular (L+1)x(2L+1) matrix in  /S|C\format <br>
+
+
+
 ### Phase_calc 
 #### Description: <br>
 Computes the phase difference between two timeseries based on the Hilbert transform method by [Philip et al. (2012) doi:10.1029/2012GL052495](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2012GL052495). The function is called by the Grace_Data_Driven_Correction function based on the paper [Vishwakarma et al. 2017, AGU WRR paper. doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
