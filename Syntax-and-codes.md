@@ -92,3 +92,17 @@ Computes the phase difference between two timeseries based on the Hilbert transf
 `ps` &ensp;&ensp;&ensp;&ensp;phase difference between filtered monthly fields and twice-filtered monthly fields 
 
  
+
+
+
+
+
+### naninterp 
+#### Description: <br>
+Interpolates NaNs in the input timeseries using scipy PchipInterpolator (cubic interpolation)<br>
+
+#### Inputs<br>
+`X` &ensp;&ensp;&ensp;&ensp;numpy timeseries with some NaN values <br>
+
+#### Outputs<br>
+`X` &ensp;&ensp;&ensp;&ensp;input numpy timeseries with NaN values filled using scipy PchipInterpolator (cubic interpolation)<br>
