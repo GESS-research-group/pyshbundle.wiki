@@ -79,6 +79,22 @@ calculates the spherical harmonic coefficients for a gridded global field by: <b
 
 
 
+### normalklm
+#### Description: <br>
+NORMALKLM returns an ellipsoidal normal field consisting of normalized -Jn, n=0,2,4,6,8<br>
+Reference: J2,J4 values for hydrostatic equilibrium ellipsoid from Lambeck (1988) "Geophysical Geodesy", p.18<br>
+
+#### Inputs<br>
+`lmax` &ensp;&ensp;&ensp;&ensp;maximum degree<br>
+`typ` &ensp;&ensp;&ensp;&ensp;&ensp;(default: wgs84) either `wgs84` (equipotential ellipsoid), `grs80`,or `he` (hydrostatic equilibrium ellipsoid)<br>
+
+#### Outputs<br>
+`nklm` &ensp;&ensp;&ensp;normal field in CS-format (sparse)<br>
+
+
+
+
+
 
 ### sc2cs 
 #### Description: <br>
