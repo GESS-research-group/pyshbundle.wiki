@@ -82,7 +82,7 @@ calculates the spherical harmonic coefficients for a gridded global field by: <b
 
 ### sc2cs 
 #### Description: <br>
-The function converts the rectangular (L+1)x(2L+1) matrix field, containing spherical harmonics coefficients in /S|C\ storage format into a square (L+1)x(L+1) matrix in |C\S| format.<br>
+The function converts the rectangular (L+1)x(2L+1) matrix field, containing spherical harmonics coefficients in /S|C\ storage format into a square (L+1)x(L+1) matrix in |C\S| format. (inverse of cs2sc)<br>
 
 #### Inputs<br>
 `field` &ensp;&ensp;&ensp;&ensp;the rectangular (L+1)x(2L+1) matrix FIELD, containing spherical harmonics coefficients in /S|C\ storage format <br>
@@ -94,7 +94,7 @@ The function converts the rectangular (L+1)x(2L+1) matrix field, containing sphe
 
 ### cs2sc 
 #### Description: <br>
-The function converts the storage format into a square (L+1)x(L+1) matrix in |C\S| format to rectangular (L+1)x(2L+1) matrix field, containing spherical harmonics coefficients in /S|C\ .<br>
+The function converts the storage format into a square (L+1)x(L+1) matrix in |C\S| format to rectangular (L+1)x(2L+1) matrix field, containing spherical harmonics coefficients in /S|C\ . (inverse of sc2cs)<br>
 
 #### Inputs<br>
 `field` &ensp;&ensp;&ensp;&ensp;the square (L+1)x(L+1) matrix FIELD , containing spherical harmonics coefficients in |C\S| storage format <br>
@@ -117,6 +117,20 @@ Computes the phase difference between two timeseries based on the Hilbert transf
 
  
 
+
+
+
+
+### gaussian 
+#### Description: <br>
+Delivers the spherical harmonic coefficients of a gaussian smoothing filter. The coefficients are calculates according to Wahr et. al. (1998) equation (34) and Swenson and Wahr equation (34)<br>
+
+#### Inputs<br>
+`L` &ensp;&ensp;&ensp;&ensp;(integer) maximum degree<br>
+`cap` &ensp;&ensp;&ensp;&ensp;(integer) half width of Gaussian smoothing function [km]<br>
+
+#### Outputs<br>
+`Wl` &ensp;&ensp;&ensp;&ensp;[L+1 x 1]  smoothing coefficients<br>
 
 
 
