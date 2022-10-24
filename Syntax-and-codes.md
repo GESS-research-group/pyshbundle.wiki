@@ -86,9 +86,9 @@ Computes the phase difference between two timeseries based on the Hilbert transf
 
 #### Inputs<br>
 `fts` &ensp;&ensp;&ensp;&ensp;filtered monthly fields  <br>
-`ffts` &ensp;&ensp;&ensp;&ensp;twice-filtered monthly fields  <br>
+`ffts` &ensp;&ensp;&ensp;twice-filtered monthly fields  <br>
 
 #### Outputs<br>
-`ps` &ensp;&ensp;&ensp;phase difference between filtered monthly fields and twice-filtered monthly fields 
+`ps` &ensp;&ensp;&ensp;&ensp;phase difference between filtered monthly fields and twice-filtered monthly fields 
 
  
