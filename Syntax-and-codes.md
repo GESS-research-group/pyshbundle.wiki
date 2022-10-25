@@ -241,14 +241,14 @@ A python file consisting of frequently used constants for GRACE signal processin
 `G      = 6.67259e-11` &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;gravitational constant [m^3 /(kg s^2)] <br>
 `au     = 149.597870691e9 ` &ensp;&ensp;&ensp;astronomical unit [m] <br>
 
-**GRS80 defining constants**<br>
+*GRS80 defining constants*<br>
 `ae     = 6378137 ` &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;semi-major axis of ellipsoid [m] <br>
 `GM     = 3.986005e14` &ensp;&ensp;&ensp;&ensp;&ensp;geocentric grav. constant [m^3 / s^2] <br>
 `J2     = 1.08263e-3` &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;earth's dyn. form factor (= -C20 unnormalized) <br>
 `Omega  = 7.292115e-5` &ensp;&ensp;&ensp;mean ang. velocity [rad/s] <br>
 
 
-**GRS80 derived constants**<br>
+*GRS80 derived constants*<br>
 `flat = 1/298.257222101` &ensp;&ensp;flattening<br>
 `J4   = -0.237091222e-5` &ensp;&ensp;&ensp;-C40 unnormalized <br>
 `J6   =  0.608347e-8 ` &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;-C60 unnormalized<br>
