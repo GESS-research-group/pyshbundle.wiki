@@ -238,7 +238,7 @@ A python file consisting of frequently used constants for GRACE signal processin
 
 #### Constants<br>
 `clight = 2.99792458e8` &ensp;&ensp;&ensp;speed of light <br>
-`G      = 6.67259e-11` &ensp;&ensp;&ensp;&ensp;gravitational constant [m^3 /(kg s^2)] <br>
+`G      = 6.67259e-11` &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;gravitational constant [m^3 /(kg s^2)] <br>
 `au     = 149.597870691e9 ` &ensp;&ensp;&ensp;astronomical unit [m] <br>
 
 **GRS80 defining constants**
