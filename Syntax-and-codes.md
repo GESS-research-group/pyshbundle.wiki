@@ -249,7 +249,7 @@ A python file consisting of frequently used constants for GRACE signal processin
 
 
 **GRS80 derived constants**
-`flat = 1/298.257222101` &ensp;&ensp;&ensp;&ensp;flattening<br>
+`flat = 1/298.257222101` &ensp;&ensp;&ensp;flattening<br>
 `J4   = -0.237091222e-5` &ensp;&ensp;-C40 unnormalized <br>
 `J6   =  0.608347e-8 ` &ensp;&ensp;&ensp;&ensp;-C60 unnormalized<br>
 `J8   = -0.1427e-10  ` &ensp;&ensp;&ensp;&ensp;-C80 unnormalized<br>
