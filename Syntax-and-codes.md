@@ -143,6 +143,27 @@ The function converts the storage format into a square (L+1)x(L+1) matrix in |C\
 
 
 
+
+
+
+### grule 
+#### Description: <br>
+The function computes Gauss base points and weight factors using the algorithm given by Davis and Rabinowitz in 'Methods of Numerical Integration', page 365, Academic Press, 1975.<br>
+
+#### Inputs<br>
+`n` &ensp;&ensp;&ensp;&ensp;number of base points required <br>
+
+#### Outputs<br>
+`bp` &ensp;&ensp;&ensp;&ensp;A numpy array containing cosines of the base points <br>
+`wf` &ensp;&ensp;&ensp;&ensp;A numpy array containing weight factor for computing integrals, etc. <br>
+
+
+
+
+
+
+
+
 ### Phase_calc 
 #### Description: <br>
 Computes the phase difference between two timeseries based on the Hilbert transform method by [Philip et al. (2012) doi:10.1029/2012GL052495](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2012GL052495). The function is called by the Grace_Data_Driven_Correction function based on the paper [Vishwakarma et al. 2017, AGU WRR paper. doi:10.1002/2017WR021150](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2017WR021150). <br>
