@@ -175,6 +175,27 @@ Computes the phase difference between two timeseries based on the Hilbert transf
 #### Outputs<br>
 `ps` &ensp;&ensp;&ensp;&ensp;phase difference between filtered monthly fields and twice-filtered monthly fields <br>
 
+
+
+
+
+
+
+### ispec 
+#### Description: <br>
+`ispec(a,b)` returns the function `F` from the spectra `a` to `b` <br>
+
+#### Inputs<br>
+`a` &ensp;&ensp;&ensp;&ensp;cosine coefficients  <br>
+`b` &ensp;&ensp;&ensp;&ensp;(default: b = -9999) sine coefficients  <br>
+`a` and `b` are defined by:
+`f(t) = a_0 + SUM_(i=1)^n2 a_i*cos(iwt) + b_i*sin(iwt)`
+with `w = ground-frequency` and `n2 = half the number of samples (+1)`. Note that no factor 2 appears in front of the sum.
+
+#### Outputs<br>
+`F = ispec(a,b)` &ensp;&ensp;&ensp;&ensp;considers A the cosine- and B the sine-spectrum. <br>
+`F = ispec(s)` &ensp;&ensp;&ensp;&ensp;assumes s is a list of `[a,b]` <br>
+If  A and B are matrices, Fourier operations are columnwise.<br>
  
 
 
