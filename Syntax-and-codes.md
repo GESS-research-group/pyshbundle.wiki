@@ -193,7 +193,7 @@ Computes the phase difference between two timeseries based on the Hilbert transf
 with <br>`w = ground-frequency` and <br>`n2 = half the number of samples (+1)`. Note that no factor 2 appears in front of the sum.
 
 #### Outputs<br>
-`F = ispec(a,b)` &ensp;&ensp;&ensp;&ensp;considers A the cosine- and B the sine-spectrum. <br>
+`F = ispec(a,b)` &ensp;&ensp;&ensp;considers A the cosine- and B the sine-spectrum. <br>
 `F = ispec(s)` &ensp;&ensp;&ensp;&ensp;assumes s is a list of `[a,b]` <br>
 If  A and B are matrices, Fourier operations are columnwise.<br>
  
