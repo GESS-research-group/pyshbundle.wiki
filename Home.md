@@ -11,8 +11,8 @@ For information about contributing, see the [Contributing page](https://github.c
 ## Introduction
 
 <ul>
-<li>General introduction to GRACE</li>
-<li>Speric harmonics analysis</li>
+<li>General introduction to GRACE - Walling</li>
+<li>Speric harmonics analysis - Vivek</li>
 </ul>
 
 ## The Inspiration
