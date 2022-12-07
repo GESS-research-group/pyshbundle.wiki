@@ -81,7 +81,6 @@ for a degree lmax, it computes the Love and Shida number (l) of the Earth for di
 #### Description: <br>
 This script contains multiple functions listed below with their descriptions: <br>
 
-### sc2cs 
 #### Description: <br>
 The function yields the eigenvalues (isotropic spectral transfer) for switching between the following gravity related quantities:
 <br> • gravitational potential [m2/s 2 ]
