@@ -25,6 +25,12 @@ GRACE stands for the Gravity Recovery and Climate Experiment, a joint satellite 
 The operating principle is as follows: 
 GRACE has a successor, GRACE-FO, which was successfully launched on 22 May 2018. 
 
+References: <br>
+1. 
+2. 
+3. 
+
+
 ### Spherical Harmonic Analysis (Vivek)
 
 ## The Inspiration
